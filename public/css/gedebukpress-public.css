@@ -1,0 +1,12 @@
+/**
+ * GedebukPress public stylesheet.
+ * For styling elements shown on the frontend.
+ */
+
+.gedebukpress-public {
+	padding: 12px 16px;
+	border: 1px solid #dcdcde;
+	border-radius: 4px;
+	background: #f6f7f7;
+	display: inline-block;
+}

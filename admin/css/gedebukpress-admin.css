@@ -1,0 +1,19 @@
+/**
+ * GedebukPress admin stylesheet.
+ * Only loaded on plugin pages.
+ * Add styles for your plugin features here.
+ */
+
+.gedebukpress-wrap {
+	max-width: 1200px;
+}
+
+.gedebukpress-placeholder {
+	background: #fff;
+	border: 1px solid #c3c4c7;
+	border-radius: 4px;
+	padding: 30px 20px;
+	margin-top: 20px;
+	text-align: center;
+	color: #646970;
+}
