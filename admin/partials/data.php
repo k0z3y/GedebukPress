@@ -1,7 +1,7 @@
 <?php
 /**
- * Admin Data page template.
- * Empty page - fill with tables, lists, or plugin data.
+ * Template halaman Data admin.
+ * Halaman kosong - isi dengan tabel, daftar, atau data plugin Anda.
  *
  * @package GedebukPress
  */

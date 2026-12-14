@@ -12,11 +12,11 @@ if ( ! defined( 'ABSPATH' ) ) {
 class GedebukPress_Deactivator {
 
 	/**
-	 * Run the plugin deactivation process.
-	 * Plugin data is NOT deleted here - use uninstall.php for that.
+	 * Menjalankan proses deaktivasi plugin.
+	 * Data plugin TIDAK dihapus di sini - gunakan uninstall.php untuk itu.
 	 */
 	public static function deactivate() {
-		// Flush rewrite rules if the plugin uses custom post types/taxonomies
+		// Flush rewrite rules jika plugin menggunakan custom post type/taxonomy
 		flush_rewrite_rules();
 	}
 }

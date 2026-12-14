@@ -14,19 +14,19 @@
  * Domain Path:       /languages
  */
 
-// Exit if the file is accessed directly from the browser
+// Exit jika file diakses langsung dari browser
 if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-// Main plugin constants
+// Konstanta utama plugin
 define( 'GEDebukPRESS_VERSION', '1.0.0' );
 define( 'GEDebukPRESS_PLUGIN_FILE', __FILE__ );
 define( 'GEDebukPRESS_PLUGIN_DIR', plugin_dir_path( __FILE__ ) );
 define( 'GEDebukPRESS_PLUGIN_URL', plugin_dir_url( __FILE__ ) );
 define( 'GEDebukPRESS_PLUGIN_BASENAME', plugin_basename( __FILE__ ) );
 
-// Load all required classes
+// Memuat semua class yang dibutuhkan
 require_once GEDebukPRESS_PLUGIN_DIR . 'includes/class-gedebukpress-loader.php';
 require_once GEDebukPRESS_PLUGIN_DIR . 'includes/class-gedebukpress-i18n.php';
 require_once GEDebukPRESS_PLUGIN_DIR . 'includes/class-gedebukpress-database.php';
@@ -37,12 +37,12 @@ require_once GEDebukPRESS_PLUGIN_DIR . 'includes/class-gedebukpress.php';
 require_once GEDebukPRESS_PLUGIN_DIR . 'includes/class-gedebukpress-activator.php';
 require_once GEDebukPRESS_PLUGIN_DIR . 'includes/class-gedebukpress-deactivator.php';
 
-// Register activation and deactivation hooks
+// Mendaftarkan hook aktivasi dan deaktivasi
 register_activation_hook( __FILE__, array( 'GedebukPress_Activator', 'activate' ) );
 register_deactivation_hook( __FILE__, array( 'GedebukPress_Deactivator', 'deactivate' ) );
 
 /**
- * Run the plugin.
+ * Menjalankan plugin.
  */
 function run_gedebukpress() {
 	$plugin = new GedebukPress();

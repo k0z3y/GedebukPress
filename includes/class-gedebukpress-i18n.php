@@ -1,6 +1,6 @@
 <?php
 /**
- * Internationalization - handles plugin translation files.
+ * Internationalization - menangani file terjemahan plugin.
  *
  * @package GedebukPress
  */
@@ -12,14 +12,14 @@ if ( ! defined( 'ABSPATH' ) ) {
 class GedebukPress_I18n {
 
 	/**
-	 * Unique plugin name.
+	 * Nama unik plugin.
 	 *
 	 * @var string
 	 */
 	private $plugin_name;
 
 	/**
-	 * Plugin version.
+	 * Versi plugin.
 	 *
 	 * @var string
 	 */
@@ -28,8 +28,8 @@ class GedebukPress_I18n {
 	/**
 	 * Constructor.
 	 *
-	 * @param string $plugin_name Plugin name.
-	 * @param string $version     Plugin version.
+	 * @param string $plugin_name Nama plugin.
+	 * @param string $version Versi plugin.
 	 */
 	public function __construct( $plugin_name, $version ) {
 		$this->plugin_name = $plugin_name;
@@ -37,7 +37,7 @@ class GedebukPress_I18n {
 	}
 
 	/**
-	 * Load the plugin text domain for translations.
+	 * Memuat text domain plugin untuk terjemahan.
 	 */
 	public function load_plugin_textdomain() {
 		load_plugin_textdomain(

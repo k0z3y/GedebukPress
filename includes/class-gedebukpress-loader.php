@@ -1,6 +1,6 @@
 <?php
 /**
- * Loader - manages all plugin actions and filters.
+ * Loader - mengelola semua action dan filter plugin.
  *
  * @package GedebukPress
  */
@@ -12,47 +12,47 @@ if ( ! defined( 'ABSPATH' ) ) {
 class GedebukPress_Loader {
 
 	/**
-	 * List of actions to be registered with WordPress.
+	 * Daftar action yang akan didaftarkan ke WordPress.
 	 *
 	 * @var array
 	 */
 	protected $actions = array();
 
 	/**
-	 * List of filters to be registered with WordPress.
+	 * Daftar filter yang akan didaftarkan ke WordPress.
 	 *
 	 * @var array
 	 */
 	protected $filters = array();
 
 	/**
-	 * Add a new action.
+	 * Menambahkan action baru.
 	 *
-	 * @param string $hook          WordPress hook name.
-	 * @param object $component     Instance of the class holding the method.
-	 * @param string $callback      Name of the method to call.
-	 * @param int    $priority      Hook priority (default 10).
-	 * @param int    $accepted_args Number of accepted arguments.
+	 * @param string $hook Nama hook WordPress.
+	 * @param object $component Instance class yang memiliki method.
+	 * @param string $callback Nama method yang dipanggil.
+	 * @param int    $priority Prioritas hook (default 10).
+	 * @param int    $accepted_args Jumlah argumen yang diterima.
 	 */
 	public function add_action( $hook, $component, $callback, $priority = 10, $accepted_args = 1 ) {
 		$this->actions = $this->add( $this->actions, $hook, $component, $callback, $priority, $accepted_args );
 	}
 
 	/**
-	 * Add a new filter.
+	 * Menambahkan filter baru.
 	 *
-	 * @param string $hook          WordPress hook name.
-	 * @param object $component     Instance of the class holding the method.
-	 * @param string $callback      Name of the method to call.
-	 * @param int    $priority      Hook priority (default 10).
-	 * @param int    $accepted_args Number of accepted arguments.
+	 * @param string $hook Nama hook WordPress.
+	 * @param object $component Instance class yang memiliki method.
+	 * @param string $callback Nama method yang dipanggil.
+	 * @param int    $priority Prioritas hook (default 10).
+	 * @param int    $accepted_args Jumlah argumen yang diterima.
 	 */
 	public function add_filter( $hook, $component, $callback, $priority = 10, $accepted_args = 1 ) {
 		$this->filters = $this->add( $this->filters, $hook, $component, $callback, $priority, $accepted_args );
 	}
 
 	/**
-	 * Store hook details in the array.
+	 * Menyimpan detail hook ke dalam array.
 	 */
 	private function add( $hooks, $hook, $component, $callback, $priority, $accepted_args ) {
 		$hooks[] = array(
@@ -66,7 +66,7 @@ class GedebukPress_Loader {
 	}
 
 	/**
-	 * Register all actions and filters with WordPress.
+	 * Mendaftarkan semua action dan filter ke WordPress.
 	 */
 	public function run() {
 		foreach ( $this->filters as $hook ) {

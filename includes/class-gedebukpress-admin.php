@@ -1,6 +1,6 @@
 <?php
 /**
- * Admin section - menu, pages, and WordPress dashboard assets.
+ * Bagian admin - menu, halaman, dan assets dashboard WordPress.
  *
  * @package GedebukPress
  */
@@ -12,14 +12,14 @@ if ( ! defined( 'ABSPATH' ) ) {
 class GedebukPress_Admin {
 
 	/**
-	 * Unique plugin name.
+	 * Nama unik plugin.
 	 *
 	 * @var string
 	 */
 	private $plugin_name;
 
 	/**
-	 * Plugin version.
+	 * Versi plugin.
 	 *
 	 * @var string
 	 */
@@ -28,8 +28,8 @@ class GedebukPress_Admin {
 	/**
 	 * Constructor.
 	 *
-	 * @param string $plugin_name Plugin name.
-	 * @param string $version     Plugin version.
+	 * @param string $plugin_name Nama plugin.
+	 * @param string $version Versi plugin.
 	 */
 	public function __construct( $plugin_name, $version ) {
 		$this->plugin_name = $plugin_name;
@@ -37,8 +37,8 @@ class GedebukPress_Admin {
 	}
 
 	/**
-	 * Register the plugin admin menu.
-	 * Shows only the plugin name - add submenus as needed.
+	 * Mendaftarkan menu admin plugin.
+	 * Hanya menampilkan nama plugin - tambah submenu sesuai kebutuhan.
 	 */
 	public function add_admin_menu() {
 		add_menu_page(
@@ -62,31 +62,31 @@ class GedebukPress_Admin {
 	}
 
 	/**
-	 * Remove the duplicate submenu automatically created by WordPress.
-	 * Must run after all menus are registered (priority 999).
+	 * Menghapus submenu duplikat yang otomatis dibuat WordPress.
+	 * Harus dijalankan setelah semua menu terdaftar (prioritas 999).
 	 */
 	public function remove_duplicate_submenu() {
 		remove_submenu_page( 'gedebukpress', 'gedebukpress' );
 	}
 
 	/**
-	 * Render the main plugin page.
+	 * Render halaman utama plugin.
 	 */
 	public function render_dashboard_page() {
 		require_once GEDebukPRESS_PLUGIN_DIR . 'admin/partials/dashboard.php';
 	}
 
 	/**
-	 * Render the Settings page.
+	 * Render halaman Settings.
 	 */
 	public function render_settings_page() {
 		require_once GEDebukPRESS_PLUGIN_DIR . 'admin/partials/settings.php';
 	}
 
 	/**
-	 * Register plugin settings via the Settings API.
-	 * No fields yet - add add_settings_field() calls here
-	 * as needed by your plugin.
+	 * Mendaftarkan setting plugin via Settings API.
+	 * Belum ada field - tambahkan add_settings_field() di sini
+	 * sesuai kebutuhan plugin Anda.
 	 */
 	public function register_settings() {
 		register_setting( 'gedebukpress_settings', 'gedebukpress_settings' );
@@ -100,14 +100,14 @@ class GedebukPress_Admin {
 	}
 
 	/**
-	 * Settings section description.
+	 * Deskripsi section pengaturan.
 	 */
 	public function render_main_section_desc() {
 		echo '<p>' . esc_html__( 'Configure the basic behavior of GedebukPress.', 'gedebukpress' ) . '</p>';
 	}
 
 	/**
-	 * Check whether the current page belongs to the plugin.
+	 * Memeriksa apakah halaman saat ini milik plugin.
 	 *
 	 * @return bool
 	 */
@@ -117,9 +117,9 @@ class GedebukPress_Admin {
 	}
 
 	/**
-	 * Load admin CSS only on plugin pages.
+	 * Memuat CSS admin hanya di halaman plugin.
 	 *
-	 * @param string $hook_suffix Admin page hook suffix.
+	 * @param string $hook_suffix Suffix halaman admin.
 	 */
 	public function enqueue_styles( $hook_suffix ) {
 		if ( ! $this->is_plugin_page() ) {
@@ -139,10 +139,10 @@ class GedebukPress_Admin {
 	}
 
 	/**
-	 * Load admin JS only on plugin pages.
-	 * Sends ajaxUrl and nonce to JavaScript via wp_localize_script.
+	 * Memuat JS admin hanya di halaman plugin.
+	 * Mengirim ajaxUrl dan nonce ke JavaScript via wp_localize_script.
 	 *
-	 * @param string $hook_suffix Admin page hook suffix.
+	 * @param string $hook_suffix Suffix halaman admin.
 	 */
 	public function enqueue_scripts( $hook_suffix ) {
 		if ( ! $this->is_plugin_page() ) {
@@ -159,7 +159,7 @@ class GedebukPress_Admin {
 				true
 			);
 
-			// Send data to JavaScript (ajax_url, nonce)
+			// Mengirim data ke JavaScript (ajax_url, nonce)
 			wp_localize_script(
 				$this->plugin_name,
 				'gedebukpressAdmin',

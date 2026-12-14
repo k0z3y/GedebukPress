@@ -1,6 +1,6 @@
 <?php
 /**
- * Main GedebukPress class - central coordination for the whole plugin.
+ * Class utama GedebukPress - pusat koordinasi seluruh plugin.
  *
  * @package GedebukPress
  */
@@ -12,21 +12,21 @@ if ( ! defined( 'ABSPATH' ) ) {
 class GedebukPress {
 
 	/**
-	 * Loader instance that manages hooks.
+	 * Instance loader yang mengelola hook.
 	 *
 	 * @var GedebukPress_Loader
 	 */
 	protected $loader;
 
 	/**
-	 * Unique plugin name (slug).
+	 * Nama unik plugin (slug).
 	 *
 	 * @var string
 	 */
 	protected $plugin_name = 'gedebukpress';
 
 	/**
-	 * Plugin version.
+	 * Versi plugin.
 	 *
 	 * @var string
 	 */
@@ -41,7 +41,7 @@ class GedebukPress {
 	}
 
 	/**
-	 * Run the plugin: register all hooks.
+	 * Menjalankan plugin: mendaftarkan semua hook.
 	 */
 	public function run() {
 		$this->set_locale();
@@ -53,7 +53,7 @@ class GedebukPress {
 	}
 
 	/**
-	 * Set up plugin internationalization.
+	 * Mengatur internationalization plugin.
 	 */
 	private function set_locale() {
 		$i18n = new GedebukPress_I18n( $this->get_plugin_name(), $this->version );
@@ -61,7 +61,7 @@ class GedebukPress {
 	}
 
 	/**
-	 * Register hooks for the admin section.
+	 * Mendaftarkan hook untuk bagian admin.
 	 */
 	private function define_admin_hooks() {
 		$plugin_admin = new GedebukPress_Admin( $this->get_plugin_name(), $this->version );
@@ -74,7 +74,7 @@ class GedebukPress {
 	}
 
 	/**
-	 * Register hooks for the frontend (public) section.
+	 * Mendaftarkan hook untuk bagian frontend (public).
 	 */
 	private function define_public_hooks() {
 		$plugin_public = new GedebukPress_Public( $this->get_plugin_name(), $this->version );
@@ -84,19 +84,19 @@ class GedebukPress {
 	}
 
 	/**
-	 * Register hooks for all AJAX endpoints.
-	 * Add new endpoints here as needed by your plugin.
+	 * Mendaftarkan hook untuk semua endpoint AJAX.
+	 * Tambahkan endpoint baru di sini sesuai kebutuhan plugin Anda.
 	 */
 	private function define_ajax_hooks() {
 		$plugin_ajax = new GedebukPress_Ajax( $this->get_plugin_name(), $this->version );
 
-		// Example AJAX endpoint registration:
+		// Contoh pendaftaran endpoint AJAX:
 		// $this->loader->add_action( 'wp_ajax_gedebukpress_example', $plugin_ajax, 'handle_example' );
 		// $this->loader->add_action( 'wp_ajax_nopriv_gedebukpress_example', $plugin_ajax, 'handle_example' );
 	}
 
 	/**
-	 * Get the plugin name.
+	 * Mengambil nama plugin.
 	 *
 	 * @return string
 	 */
@@ -105,7 +105,7 @@ class GedebukPress {
 	}
 
 	/**
-	 * Get the plugin version.
+	 * Mengambil versi plugin.
 	 *
 	 * @return string
 	 */
@@ -114,7 +114,7 @@ class GedebukPress {
 	}
 
 	/**
-	 * Get the loader instance.
+	 * Mengambil instance loader.
 	 *
 	 * @return GedebukPress_Loader
 	 */

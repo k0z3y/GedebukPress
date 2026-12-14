@@ -1,6 +1,6 @@
 <?php
 /**
- * Database helper - manages plugin custom tables.
+ * Database helper - mengelola custom table plugin.
  *
  * @package GedebukPress
  */
@@ -12,10 +12,10 @@ if ( ! defined( 'ABSPATH' ) ) {
 class GedebukPress_Database {
 
 	/**
-	 * Create all plugin custom tables.
-	 * Called on plugin activation.
+	 * Membuat semua custom table plugin.
+	 * Dipanggil saat aktivasi plugin.
 	 *
-	 * Example table creation - adjust to your plugin needs:
+	 * Contoh pembuatan table - sesuaikan dengan kebutuhan plugin Anda:
 	 *
 	 * global $wpdb;
 	 * $charset_collate = $wpdb->get_charset_collate();
@@ -32,13 +32,13 @@ class GedebukPress_Database {
 	 * dbDelta( $sql );
 	 */
 	public static function create_tables() {
-		// No custom tables yet. Add them here if needed.
+		// Belum ada custom table. Tambahkan di sini jika diperlukan.
 	}
 
 	/**
-	 * Get the full name of a plugin table (with prefix).
+	 * Mengambil nama lengkap sebuah table plugin (dengan prefix).
 	 *
-	 * @param string $table_name Table name without prefix.
+	 * @param string $table_name Nama table tanpa prefix.
 	 * @return string
 	 */
 	public static function get_table_name( $table_name ) {

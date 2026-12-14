@@ -12,21 +12,21 @@ if ( ! defined( 'ABSPATH' ) ) {
 class GedebukPress_Activator {
 
 	/**
-	 * Run the plugin activation process.
+	 * Menjalankan proses aktivasi plugin.
 	 */
 	public static function activate() {
-		// Create custom database tables if needed
+		// Membuat custom table database jika diperlukan
 		GedebukPress_Database::create_tables();
 
-		// Store the plugin version
+		// Menyimpan versi plugin
 		update_option( 'gedebukpress_version', GEDebukPRESS_VERSION );
 
-		// Store default settings if none exist
+		// Menyimpan pengaturan default jika belum ada
 		if ( false === get_option( 'gedebukpress_settings' ) ) {
 			add_option( 'gedebukpress_settings', array() );
 		}
 
-		// Flush rewrite rules if the plugin uses custom post types/taxonomies
+		// Flush rewrite rules jika plugin menggunakan custom post type/taxonomy
 		flush_rewrite_rules();
 	}
 }

@@ -1,6 +1,6 @@
 <?php
 /**
- * AJAX handler - all plugin data endpoints.
+ * Handler AJAX - semua endpoint data plugin.
  *
  * @package GedebukPress
  */
@@ -12,14 +12,14 @@ if ( ! defined( 'ABSPATH' ) ) {
 class GedebukPress_Ajax {
 
 	/**
-	 * Unique plugin name.
+	 * Nama unik plugin.
 	 *
 	 * @var string
 	 */
 	private $plugin_name;
 
 	/**
-	 * Plugin version.
+	 * Versi plugin.
 	 *
 	 * @var string
 	 */
@@ -28,8 +28,8 @@ class GedebukPress_Ajax {
 	/**
 	 * Constructor.
 	 *
-	 * @param string $plugin_name Plugin name.
-	 * @param string $version     Plugin version.
+	 * @param string $plugin_name Nama plugin.
+	 * @param string $version Versi plugin.
 	 */
 	public function __construct( $plugin_name, $version ) {
 		$this->plugin_name = $plugin_name;
@@ -37,9 +37,9 @@ class GedebukPress_Ajax {
 	}
 
 	/**
-	 * Verify nonce and admin capability.
-	 * Stops with wp_send_json_error on failure.
-	 * Use this method at the start of every admin AJAX endpoint.
+	 * Memeriksa nonce dan hak akses admin.
+	 * Berhenti dengan wp_send_json_error jika gagal.
+	 * Gunakan method ini di awal setiap endpoint AJAX admin.
 	 *
 	 * @return void
 	 */
@@ -52,16 +52,16 @@ class GedebukPress_Ajax {
 	}
 
 	/**
-	 * Example AJAX endpoint - delete or replace with your own endpoints.
+	 * Contoh endpoint AJAX - hapus atau ganti dengan endpoint Anda sendiri.
 	 *
-	 * To enable it, register the hook inside define_ajax_hooks()
-	 * in class-gedebukpress.php, then call it from JavaScript
-	 * with action 'gedebukpress_example'.
+	 * Untuk mengaktifkannya, daftarkan hook di dalam define_ajax_hooks()
+	 * pada class-gedebukpress.php, lalu panggil dari JavaScript
+	 * dengan action 'gedebukpress_example'.
 	 */
 	public function handle_example() {
 		$this->verify_request();
 
-		// Process your data here, then send a JSON response
+		// Proses data di sini, lalu kirim response JSON
 		wp_send_json_success(
 			array(
 				'message' => __( 'AJAX endpoint is working.', 'gedebukpress' ),

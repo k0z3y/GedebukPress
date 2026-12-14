@@ -68,6 +68,12 @@ Don't want to rename manually? Use the **[GedebukPress Plugin Generator](https:/
 - WordPress 5.8+
 - PHP 7.4+
 
+## Support
+
+GedebukPress is free and open source. If it helps your work, consider supporting development:
+
+[![Donate with PayPal](https://img.shields.io/badge/Donate-PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/DannieHerdyawan)
+
 ## License
 
 GPLv2 or later — same as WordPress.

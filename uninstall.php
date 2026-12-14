@@ -1,20 +1,20 @@
 <?php
 /**
- * Uninstall file - runs when the plugin is deleted from WordPress.
+ * File uninstall - dijalankan saat plugin dihapus dari WordPress.
  *
  * @package GedebukPress
  */
 
-// Exit if not a legitimate uninstall process
+// Exit jika bukan proses uninstall yang sah
 if ( ! defined( 'WP_UNINSTALL_PLUGIN' ) ) {
 	exit;
 }
 
 global $wpdb;
 
-// Delete all plugin options
+// Menghapus semua option plugin
 delete_option( 'gedebukpress_settings' );
 delete_option( 'gedebukpress_version' );
 
-// Example custom table removal - adjust to your plugin tables:
+// Contoh menghapus custom table - sesuaikan dengan table plugin Anda:
 // $wpdb->query( "DROP TABLE IF EXISTS {$wpdb->prefix}gedebukpress_items" );

@@ -1,7 +1,7 @@
 <?php
 /**
- * Admin Reports page template.
- * Empty page - fill with reporting features for your plugin.
+ * Template halaman Reports admin.
+ * Halaman kosong - isi dengan fitur laporan plugin Anda.
  *
  * @package GedebukPress
  */

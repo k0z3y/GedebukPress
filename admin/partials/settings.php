@@ -1,7 +1,7 @@
 <?php
 /**
- * Admin Settings page template.
- * Empty page - fill with your plugin settings form.
+ * Template halaman Settings admin.
+ * Halaman kosong - isi dengan form pengaturan plugin Anda.
  *
  * @package GedebukPress
  */

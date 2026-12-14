@@ -1,7 +1,7 @@
 <?php
 /**
- * Public section - frontend assets.
- * Add shortcodes, widgets, or frontend hooks here.
+ * Bagian public - assets frontend.
+ * Tambahkan shortcode, widget, atau hook frontend di sini.
  *
  * @package GedebukPress
  */
@@ -13,14 +13,14 @@ if ( ! defined( 'ABSPATH' ) ) {
 class GedebukPress_Public {
 
 	/**
-	 * Unique plugin name.
+	 * Nama unik plugin.
 	 *
 	 * @var string
 	 */
 	private $plugin_name;
 
 	/**
-	 * Plugin version.
+	 * Versi plugin.
 	 *
 	 * @var string
 	 */
@@ -29,8 +29,8 @@ class GedebukPress_Public {
 	/**
 	 * Constructor.
 	 *
-	 * @param string $plugin_name Plugin name.
-	 * @param string $version     Plugin version.
+	 * @param string $plugin_name Nama plugin.
+	 * @param string $version Versi plugin.
 	 */
 	public function __construct( $plugin_name, $version ) {
 		$this->plugin_name = $plugin_name;
@@ -38,7 +38,7 @@ class GedebukPress_Public {
 	}
 
 	/**
-	 * Register frontend stylesheet.
+	 * Mendaftarkan stylesheet frontend.
 	 */
 	public function enqueue_styles() {
 		$css_file = GEDebukPRESS_PLUGIN_DIR . 'public/css/gedebukpress-public.css';
@@ -54,7 +54,7 @@ class GedebukPress_Public {
 	}
 
 	/**
-	 * Register frontend script.
+	 * Mendaftarkan script frontend.
 	 */
 	public function enqueue_scripts() {
 		$js_file = GEDebukPRESS_PLUGIN_DIR . 'public/js/gedebukpress-public.js';

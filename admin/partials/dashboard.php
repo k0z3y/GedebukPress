@@ -1,8 +1,8 @@
 <?php
 /**
- * Admin Dashboard page template.
- * Empty page - fill with your plugin features.
- * Contains HTML only - all JS lives in admin/js/gedebukpress-admin.js
+ * Template halaman Dashboard admin.
+ * Halaman kosong - isi dengan fitur plugin Anda.
+ * Hanya berisi HTML - semua JS ada di admin/js/gedebukpress-admin.js
  *
  * @package GedebukPress
  */
