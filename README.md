@@ -25,23 +25,23 @@ Or compress the folder into a `.zip` and use **Plugins → Add New → Upload Pl
 
 ```
 gedebukpress/
-├── gedebukpress.php          ← Plugin entry point
-├── uninstall.php             ← Cleanup on plugin deletion
-├── readme.txt                ← WordPress.org listing
+├── gedebukpress.php                        ← Plugin entry point
+├── uninstall.php                           ← Cleanup on plugin deletion
+├── readme.txt                              ← WordPress.org listing
 ├── includes/
-│   ├── class-gedebukpress.php           ← Main coordinator
-│   ├── class-gedebukpress-loader.php    ← Hook system
-│   ├── class-gedebukpress-admin.php     ← Admin panel logic
-│   ├── class-gedebukpress-public.php    ← Frontend logic
-│   ├── class-gedebukpress-ajax.php      ← AJAX handlers
-│   ├── class-gedebukpress-database.php  ← DB tables & queries
-│   ├── class-gedebukpress-i18n.php      ← Translations
-│   ├── class-gedebukpress-activator.php ← Activation tasks
+│   ├── class-gedebukpress.php              ← Main coordinator
+│   ├── class-gedebukpress-loader.php       ← Hook system
+│   ├── class-gedebukpress-admin.php        ← Admin panel logic
+│   ├── class-gedebukpress-public.php       ← Frontend logic
+│   ├── class-gedebukpress-ajax.php         ← AJAX handlers
+│   ├── class-gedebukpress-database.php     ← DB tables & queries
+│   ├── class-gedebukpress-i18n.php         ← Translations
+│   ├── class-gedebukpress-activator.php    ← Activation tasks
 │   └── class-gedebukpress-deactivator.php
 ├── admin/
 │   ├── css/gedebukpress-admin.css
 │   ├── js/gedebukpress-admin.js
-│   └── partials/              ← Page templates (HTML only)
+│   └── partials/                           ← Page templates (HTML only)
 │       ├── dashboard.php
 │       ├── settings.php
 │       ├── data.php
@@ -49,7 +49,7 @@ gedebukpress/
 ├── public/
 │   ├── css/gedebukpress-public.css
 │   └── js/gedebukpress-public.js
-└── languages/                 ← .po/.mo/.pot translation files
+└── languages/                              ← .po/.mo/.pot translation files
 ```
 
 ## Quick Start
