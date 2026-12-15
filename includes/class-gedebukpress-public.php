@@ -41,11 +41,11 @@ class GedebukPress_Public {
 	 * Mendaftarkan stylesheet frontend.
 	 */
 	public function enqueue_styles() {
-		$css_file = GEDebukPRESS_PLUGIN_DIR . 'public/css/gedebukpress-public.css';
+		$css_file = GEDebukPRESS_PLUGIN_DIR . 'public/assets/css/gedebukpress-public.css';
 		if ( file_exists( $css_file ) ) {
 			wp_enqueue_style(
 				$this->plugin_name,
-				GEDebukPRESS_PLUGIN_URL . 'public/css/gedebukpress-public.css',
+				GEDebukPRESS_PLUGIN_URL . 'public/assets/css/gedebukpress-public.css',
 				array(),
 				$this->version,
 				'all'
@@ -57,11 +57,11 @@ class GedebukPress_Public {
 	 * Mendaftarkan script frontend.
 	 */
 	public function enqueue_scripts() {
-		$js_file = GEDebukPRESS_PLUGIN_DIR . 'public/js/gedebukpress-public.js';
+		$js_file = GEDebukPRESS_PLUGIN_DIR . 'public/assets/js/gedebukpress-public.js';
 		if ( file_exists( $js_file ) ) {
 			wp_enqueue_script(
 				$this->plugin_name,
-				GEDebukPRESS_PLUGIN_URL . 'public/js/gedebukpress-public.js',
+				GEDebukPRESS_PLUGIN_URL . 'public/assets/js/gedebukpress-public.js',
 				array(),
 				$this->version,
 				true

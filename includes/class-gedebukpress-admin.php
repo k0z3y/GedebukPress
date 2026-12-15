@@ -126,11 +126,11 @@ class GedebukPress_Admin {
 			return;
 		}
 
-		$css_file = GEDebukPRESS_PLUGIN_DIR . 'admin/css/gedebukpress-admin.css';
+		$css_file = GEDebukPRESS_PLUGIN_DIR . 'admin/assets/css/gedebukpress-admin.css';
 		if ( file_exists( $css_file ) ) {
 			wp_enqueue_style(
 				$this->plugin_name,
-				GEDebukPRESS_PLUGIN_URL . 'admin/css/gedebukpress-admin.css',
+				GEDebukPRESS_PLUGIN_URL . 'admin/assets/css/gedebukpress-admin.css',
 				array(),
 				$this->version,
 				'all'
@@ -149,11 +149,11 @@ class GedebukPress_Admin {
 			return;
 		}
 
-		$js_file = GEDebukPRESS_PLUGIN_DIR . 'admin/js/gedebukpress-admin.js';
+		$js_file = GEDebukPRESS_PLUGIN_DIR . 'admin/assets/js/gedebukpress-admin.js';
 		if ( file_exists( $js_file ) ) {
 			wp_enqueue_script(
 				$this->plugin_name,
-				GEDebukPRESS_PLUGIN_URL . 'admin/js/gedebukpress-admin.js',
+				GEDebukPRESS_PLUGIN_URL . 'admin/assets/js/gedebukpress-admin.js',
 				array( 'jquery' ),
 				$this->version,
 				true

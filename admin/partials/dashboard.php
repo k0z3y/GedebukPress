@@ -2,7 +2,7 @@
 /**
  * Template halaman Dashboard admin.
  * Halaman kosong - isi dengan fitur plugin Anda.
- * Hanya berisi HTML - semua JS ada di admin/js/gedebukpress-admin.js
+ * Hanya berisi HTML - semua JS ada di admin/assets/js/gedebukpress-admin.js
  *
  * @package GedebukPress
  */
