@@ -39,16 +39,24 @@ gedebukpress/
 │   ├── class-gedebukpress-activator.php    ← Activation tasks
 │   └── class-gedebukpress-deactivator.php
 ├── admin/
-│   ├── css/gedebukpress-admin.css
-│   ├── js/gedebukpress-admin.js
+│   ├── assets/
+│   │   ├── css/
+│   │   │   └── gedebukpress-admin.css
+│   │   ├── js/
+│   │   │   └── gedebukpress-admin.js
+│   │   └── img/
 │   └── partials/                           ← Page templates (HTML only)
 │       ├── dashboard.php
 │       ├── settings.php
 │       ├── data.php
 │       └── reports.php
 ├── public/
-│   ├── css/gedebukpress-public.css
-│   └── js/gedebukpress-public.js
+│   └── assets/
+│       ├── css/
+│       │   └── gedebukpress-public.css
+│       ├── js/
+│       │   └── gedebukpress-public.js
+│       └── img/
 └── languages/                              ← .po/.mo/.pot translation files
 ```
 
