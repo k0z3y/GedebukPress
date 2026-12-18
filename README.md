@@ -67,9 +67,13 @@ gedebukpress/
 3. **Add your features** — register hooks in `class-gedebukpress.php`, implement logic in the relevant class
 4. **Keep concerns separated** — PHP logic in `includes/`, HTML in `partials/`, CSS in `css/`, JS in `js/`
 
-## Generating Your Own Boilerplate
+## Documentation, Examples & Generator
 
-Don't want to rename manually? Use the **[GedebukPress Plugin Generator](https://gedebuk.dev)** — fill in a form and download a ready-to-install ZIP with all names, classes, and files rewritten automatically.
+Full documentation, working example plugins, and the online boilerplate generator are available on the official website at **[gedebuk.dev](https://gedebuk.dev)**:
+
+- **[Plugin Generator](https://gedebuk.dev)** — fill in a form and download a ready-to-install ZIP with all names, classes, and files rewritten automatically
+- **[Documentation](https://gedebuk.dev)** — step-by-step guides covering Getting Started, Project Structure, Admin Panel, AJAX Endpoints, Database (`dbDelta`), Frontend, and Translation (i18n)
+- **[Example Plugins](https://gedebuk.dev)** — ready-to-install reference plugins built on top of GedebukPress
 
 ## Requirements
 
@@ -80,7 +84,7 @@ Don't want to rename manually? Use the **[GedebukPress Plugin Generator](https:/
 
 GedebukPress is free and open source. If it helps your work, consider supporting development:
 
-[![Donate with PayPal](https://img.shields.io/badge/Donate-PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/DannieHerdyawan)
+[![Donate with PayPal](https://shields.io)](https://paypal.me)
 
 ## License
 
