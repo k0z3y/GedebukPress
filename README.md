@@ -23,7 +23,7 @@ Or compress the folder into a `.zip` and use **Plugins → Add New → Upload Pl
 
 ## Project Structure
 
-```
+```text
 gedebukpress/
 ├── gedebukpress.php                        ← Plugin entry point
 ├── uninstall.php                           ← Cleanup on plugin deletion
@@ -62,14 +62,14 @@ gedebukpress/
 
 ## Quick Start
 
-1. **Rename everything** — search & replace `gedebukpress`, `GedebukPress`, and `GEDebukPRESS` with your plugin's slug, class prefix, and text domain
+1. **Rename everything** — search & replace `gedebukpress`, `GedebukPress`, and `GEDEBUKPRESS` with your plugin's slug, class prefix, and text domain
 2. **Update the plugin header** in `gedebukpress.php` — name, description, author, version
 3. **Add your features** — register hooks in `class-gedebukpress.php`, implement logic in the relevant class
 4. **Keep concerns separated** — PHP logic in `includes/`, HTML in `partials/`, CSS in `css/`, JS in `js/`
 
 ## Generating Your Own Boilerplate
 
-Don't want to rename manually? Use the **[GedebukPress Plugin Generator]([https://gedebukpress.ct.ws](https://gedebuk.dev))** — fill in a form and download a ready-to-install ZIP with all names, classes, and files rewritten automatically.
+Don't want to rename manually? Use the **[GedebukPress Plugin Generator](https://gedebuk.dev)** — fill in a form and download a ready-to-install ZIP with all names, classes, and files rewritten automatically.
 
 ## Requirements
 
