@@ -84,7 +84,7 @@ Full documentation, working example plugins, and the online boilerplate generato
 
 GedebukPress is free and open source. If it helps your work, consider supporting development:
 
-[![Donate with PayPal](https://shields.io)](https://paypal.me)
+[![Donate with PayPal](https://img.shields.io/badge/Donate-PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/DannieHerdyawan)
 
 ## License
 
