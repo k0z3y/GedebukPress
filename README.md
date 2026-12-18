@@ -69,7 +69,7 @@ gedebukpress/
 
 ## Generating Your Own Boilerplate
 
-Don't want to rename manually? Use the **[GedebukPress Plugin Generator](https://gedebukpress.ct.ws)** — fill in a form and download a ready-to-install ZIP with all names, classes, and files rewritten automatically.
+Don't want to rename manually? Use the **[GedebukPress Plugin Generator]([https://gedebukpress.ct.ws](https://gedebuk.dev))** — fill in a form and download a ready-to-install ZIP with all names, classes, and files rewritten automatically.
 
 ## Requirements
 
